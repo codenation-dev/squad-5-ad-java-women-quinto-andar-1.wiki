@@ -11,4 +11,6 @@ Em projetos modernos é cada vez mais comum o uso de arquiteturas baseadas em se
 * Endpoints para serem usados pelo frontend da aplicação
 * Endpoint que será usado para gravar os logs de erro em um banco de dados relacional
 
+**// add os endpoints**
+
 Os endpoints podem ser vistos usando o Swagger
