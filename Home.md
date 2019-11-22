@@ -14,3 +14,5 @@ Em projetos modernos é cada vez mais comum o uso de arquiteturas baseadas em se
 **// add os endpoints**
 
 Os endpoints podem ser vistos usando o Swagger
+
+### Banco de Dados PostgreSQL
