@@ -4,5 +4,5 @@ O projeto foi criado utilizando o banco de dados PostgreSQL.
 
 Diagrama do banco de dados:
 
-//Anexar imagem do diagrama
+**//Anexar imagem do diagrama**
 
