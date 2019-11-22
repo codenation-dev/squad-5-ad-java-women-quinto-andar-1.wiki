@@ -1,5 +1,3 @@
-# Backend
-
 A API consistem em um conjunto de endpoints para coleta dos erros, e da manipulação dos resultados pelo usuário com token válido
 
 Desenvolvimento de API Rest em Java 8 utilizando:
