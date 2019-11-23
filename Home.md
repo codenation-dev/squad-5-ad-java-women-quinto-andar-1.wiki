@@ -98,6 +98,66 @@ Em projetos modernos é cada vez mais comum o uso de arquiteturas baseadas em se
     <td>DELETE</td>
     <td>Deleta um usuário por id</td>
   </tr>
+  <tr>
+    <td>/tenant</td>
+    <td>GET</td>
+    <td>Busca todos os tenants</td>
+  </tr>
+  <tr>
+    <td>/tenant</td>
+    <td>POST</td>
+    <td>Cria um tenant</td>
+  </tr>
+  <tr>
+    <td>/tenant/{id}</td>
+    <td>GET</td>
+    <td>Busca tenants por id</td>
+  </tr>
+  <tr>
+    <td>/trackedSystem</td>
+    <td>GET</td>
+    <td>Busca todos tracked systems</td>
+  </tr>
+  <tr>
+    <td>/trackedSystem</td>
+    <td>POST</td>
+    <td>Cria um tracked system</td>
+  </tr>
+  <tr>
+    <td>/trackedSystem</td>
+    <td>PUT</td>
+    <td>Altera um tracked system</td>
+  </tr>
+  <tr>
+    <td>/trackedSystem</td>
+    <td>DELETE</td>
+    <td>Deleta um tracked system</td>
+  </tr>
+  <tr>
+    <td>/trackedSystem/{id}</td>
+    <td>GET</td>
+    <td>Busca um tracked system por id</td>
+  </tr>
+  <tr>
+    <td>/trackedSystem/{id}</td>
+    <td>DELETE</td>
+    <td>Deleta um tracked system por id</td>
+  </tr>
+  <tr>
+    <td>/trackedSystem/name/{name}</td>
+    <td>GET</td>
+    <td>Busca um tracked system por nome</td>
+  </tr>
+  <tr>
+    <td>/trackedSystem/tenant/{tenantId}</td>
+    <td>GET</td>
+    <td>Busca um tracked system por tenant</td>
+  </tr>
+  <tr>
+    <td>/trackedSystem/token/{token}</td>
+    <td>GET</td>
+    <td>Busca um tracked system por token</td>
+  </tr>
 </table>`
 
 Os endpoints podem ser vistos usando o Swagger
