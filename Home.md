@@ -19,23 +19,24 @@ Em projetos modernos é cada vez mais comum o uso de arquiteturas baseadas em se
   </tr>
   <tr>
     <td>/archive</td>
-    <td>/archive/{id}</td>
-    <td>/archive/{id}</td>
-    <td>/archive/{id}/log</td>
-  </tr>
-  <tr>
     <td>GET</td>
-    <td>GET</td>
-    <td>DELETE</td>
-    <td>GET</td>
-  </tr>
-  <tr>
     <td>Procura todos os logs arquivados</td>
+  </tr>
+  <tr>
+    <td>/archive/{id}</td>
+    <td>GET</td>
     <td>Procura por um log arquivado por id</td>
+  </tr>
+  <tr>
+    <td>/archive/{id}</td>
+    <td>DELETE</td>
     <td>Deleta um log arquivado</td>
+  </tr>
+  <tr>
+    <td>/archive/{id}/log</td>
+    <td>GET</td>
     <td>Cria um log a partir de um log arquivado</td>
   </tr>
-  
 </table>`
 
 Os endpoints podem ser vistos usando o Swagger
