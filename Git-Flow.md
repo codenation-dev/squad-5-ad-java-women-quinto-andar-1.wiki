@@ -1,4 +1,4 @@
-![gitflow](https://drive.google.com/drive/u/0/folders/1t8b-fGLPJKCWNX7URqgqHL_KpkaIchf8)Nossa squad optou por realizar um fluxo do git flow para nos ajudar na organização do projeto,e ter total controle do que será produzido.
+Nossa squad optou por realizar um fluxo do git flow para nos ajudar na organização do projeto,e ter total controle do que será produzido.
 
 A **master** irá conter todo o código já testado, versionado que será entregue ao cliente.
 
@@ -21,6 +21,4 @@ Utilizamos o seguinte Git Flow:
     * isso só deve acontecer após todo o desenvolvimento finalizado, entrega do projeto
 
 Exemplo gráfico
-![](https://trello-attachments.s3.amazonaws.com/5d7f9097b3b2b64832dccee5/5db4a51ee275104c7bae7583/a104d4d9f0184c896651767f6f943d83/gitFlowSakura.png)
-
-![](https://drive.google.com/drive/u/0/folders/1t8b-fGLPJKCWNX7URqgqHL_KpkaIchf8)
+![](https://trello-attachments.s3.amazonaws.com/5d7f9097b3b2b64832dccee5/5dd93eb3df598d184b97a48f/a2ec35d36d513b4ae32e4a01aa1ec413/gitflow.png)
