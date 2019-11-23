@@ -37,6 +37,67 @@ Em projetos modernos é cada vez mais comum o uso de arquiteturas baseadas em se
     <td>GET</td>
     <td>Cria um log a partir de um log arquivado</td>
   </tr>
+  <tr>
+    <td>/logOccurrence</td>
+    <td>GET</td>
+    <td>Procura todos os logOccurrences</td>
+  </tr>
+  <tr>
+    <td>/logOccurrence</td>
+    <td>POST</td>
+    <td>Cria um logOccurrence de um Tracked System</td>
+  </tr>
+  <tr>
+    <td>/logOccurrence/{id}</td>
+    <td>GET</td>
+    <td>Busca um logOccurrence por id</td>
+  </tr>
+  <tr>
+    <td>/logOccurrence/{id}</td>
+    <td>DELETE</td>
+    <td>Deleta logOccurrence de um Log id e Occurrence id</td>
+  </tr>
+  <tr>
+    <td>/logOccurrence/{id}/archive</td>
+    <td>GET</td>
+    <td>Envia uma logOccurrence para arquivo</td>
+  </tr>
+  <tr>
+    <td>/logOccurrence/{logId}/{occurrenceId}</td>
+    <td>GET</td>
+    <td>Busca todos os logOccurrences por Log id e Occurrence 
+    id</td>
+  </tr>
+  <tr>
+    <td>/logOccurrence/environment/{environment}</td>
+    <td>GET</td>
+    <td>Busca logOccurrences por filtro</td>
+  </tr>
+  <tr>
+    <td>/login</td>
+    <td>POST</td>
+    <td>Cria um novo usuário</td>
+  </tr>
+  <tr>
+    <td>/systemUser</td>
+    <td>GET</td>
+    <td>Busca todos os usuários</td>
+  </tr>
+  <tr>
+    <td>/systemUser</td>
+    <td>PUT</td>
+    <td>Altera um dado do usuário</td>
+  </tr>
+  <tr>
+    <td>/systemUser/{id}</td>
+    <td>GET</td>
+    <td>Busca um usuário por id</td>
+  </tr>
+  <tr>
+    <td>/systemUser/{id}</td>
+    <td>DELETE</td>
+    <td>Deleta um usuário por id</td>
+  </tr>
 </table>`
 
 Os endpoints podem ser vistos usando o Swagger
