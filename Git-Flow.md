@@ -1,4 +1,4 @@
-Nossa squad optou por realizar um fluxo do git flow para nos ajudar na organização do projeto,e ter total controle do que será produzido.
+![gitflow](https://drive.google.com/drive/u/0/folders/1t8b-fGLPJKCWNX7URqgqHL_KpkaIchf8)Nossa squad optou por realizar um fluxo do git flow para nos ajudar na organização do projeto,e ter total controle do que será produzido.
 
 A **master** irá conter todo o código já testado, versionado que será entregue ao cliente.
 
