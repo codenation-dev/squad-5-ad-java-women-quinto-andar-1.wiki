@@ -7,6 +7,8 @@ Esta branch deve sempre conter o código mais atual,
 
 As branchs de **feature** seram ramificadas tendo a develop como base, e é nesse tipo de branch que deve ocorrer o desenvolvimento.
 
+![](https://trello-attachments.s3.amazonaws.com/5d7f9097b3b2b64832dccee5/5dd93eb3df598d184b97a48f/3a18814fac14e280c8a197c68127204a/WhatsApp_Image_2019-11-23_at_11.34.41.jpeg)
+
 Utilizamos o seguinte Git Flow:
 
 * Criar branch dev a partir da branch master
