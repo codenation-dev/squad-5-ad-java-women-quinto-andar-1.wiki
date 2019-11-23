@@ -21,4 +21,4 @@ Utilizamos o seguinte Git Flow:
     * isso só deve acontecer após todo o desenvolvimento finalizado, entrega do projeto
 
 Exemplo gráfico
-
+![](https://trello-attachments.s3.amazonaws.com/5d7f9097b3b2b64832dccee5/5db4a51ee275104c7bae7583/a104d4d9f0184c896651767f6f943d83/gitFlowSakura.png)
