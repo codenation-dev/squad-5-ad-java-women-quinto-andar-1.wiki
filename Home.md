@@ -15,4 +15,5 @@ Em projetos modernos é cada vez mais comum o uso de arquiteturas baseadas em se
 
 Os endpoints podem ser vistos usando o Swagger
 
-### Banco de Dados - PostgreSQL
+### Banco de Dados - PostgreSQL 
+![bdSakuraErrorCaptor](https://drive.google.com/file/d/1apMqbYtxqRrjSWgmBesH0tnXBBkDCjET/view?usp=sharing)
