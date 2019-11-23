@@ -4,5 +4,5 @@ O projeto foi criado utilizando o banco de dados PostgreSQL.
 
 Diagrama do banco de dados:
 
-**//Anexar imagem do diagrama**
+![](https://trello-attachments.s3.amazonaws.com/5d7f9097b3b2b64832dccee5/5db4a51ee275104c7bae7583/be75fab38796fba6997fbe510eab6f75/bdSakura.png)
 
